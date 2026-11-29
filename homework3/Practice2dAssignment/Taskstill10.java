@@ -1,9 +1,9 @@
-package Practice2dassignment;
+package Practice2dAssignment;
 
 import java.util.Scanner;
 
 
-public class Tasks10 {
+public class Taskstill10 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         
@@ -197,6 +197,35 @@ public class Tasks10 {
         // }
 
         // System.out.println("Amount of zeros: "+zeroAmo);
+
+
+
+
+
+
+
+        System.out.println("////////////////////////");
+
+        int[] thoughArray = new int[6];
+        for (int i=0;i<thoughArray.length; i++){
+            System.out.println("Enter the "+(i+1)+" number");
+            
+            thoughArray[i] = sc.nextInt();
+            if (thoughArray[i]<0) {
+                System.out.println("The score cannot be less than 0");
+                i--;
+            }
+        }
+
+        int passCoun =0;
+
+        for (int i : thoughArray) {
+            if (i>=60) {
+                passCoun++;
+            }
+        }
+
+        System.out.println("Passed: "+passCoun);
 
 
 
