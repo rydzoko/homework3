@@ -1,4 +1,4 @@
-package Practice2dAssignment;
+package Practice2dassignment;
 
 import java.util.Scanner;
 
