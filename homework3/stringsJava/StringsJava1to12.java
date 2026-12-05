@@ -1,7 +1,8 @@
+package stringsJava;
 
 import java.util.Scanner;
 
-public class StringsJava {
+public class StringsJava1to12 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         
@@ -100,7 +101,7 @@ public class StringsJava {
 
     System.out.println("\n\ntask6\n\n");
 
-    System.out.println("Enter a word with more than or equal to 5 letters: ");
+    System.out.println("Enter a userInput with more than or equal to 5 letters: ");
     
     String userInputBegin = " ";
     String userInputEnd = " ";
@@ -120,7 +121,7 @@ public class StringsJava {
 
     /////////////////////////////
     System.out.println("\n\ntask7\n\n");
-    System.out.println("Enter a word or a sentence to be processed: ");
+    System.out.println("Enter a userInput or a sentence to be processed: ");
     userInput = sc.nextLine();
     int count = 0;
     for (int i =0; i<userInput.length();i++) {
@@ -152,7 +153,7 @@ public class StringsJava {
     //////////////////////////////////
     System.out.println("\n\ntask9\n\n");
 
-    System.out.println("Enter a word or a sequence of words (sentence): ");
+    System.out.println("Enter a userInput or a sequence of userInputs (sentence): ");
     userInput = sc.nextLine();
 
     for (int i = userInput.length()-1 ; i>=0; i--){
@@ -161,7 +162,7 @@ public class StringsJava {
     ///////////////////////
     System.out.println("\n\ntask10\n\n");
     
-    System.out.println("Enter a palindrome or any other words");
+    System.out.println("Enter a palindrome or any other userInputs");
     userInput= sc.nextLine();
     String reverse="";
     for (int i = userInput.length()-1; i>=0 ; i--) {
@@ -179,21 +180,44 @@ public class StringsJava {
     //////////////////////////
     System.out.println("\n\ntask11\n\n");
     String sometext = "  hey   world   for someone!  ";
-        int wordCount = 0;
+        int userInputCount = 0;
 
         for (int i = 0; i < sometext.length();i++) {
             if (sometext.charAt(i) != ' ') { 
                 if (i == 0 || sometext.charAt(i- 1) == ' ') {
-                    wordCount++;
+                    userInputCount++;
                 }
             }
         }
-        System.out.println("Word count is at: " + wordCount);
+        System.out.println("userInput count is at: " + userInputCount);
 
 
 
-    ///////////////////
+        ///////////////////
+        System.out.println("\n\ntask12\n\n");
+        System.out.println("Let's find the most frequent character, enter a userInput: ");
+        userInput = sc.nextLine();
 
+    
+        char mostFreq = userInput.charAt(0);
+        int maxCount = 0;
+
+        for (int i = 0; i < userInput.length(); i++) {
+            char current = userInput.charAt(i);
+            int count1 = 0;
+
+            for (int j = 0; j < userInput.length(); j++) {
+                if (userInput.charAt(j) == current) {
+                    count1++;
+                }
+            }
+
+            if (count1 > maxCount) {
+                maxCount = count1;
+                mostFreq = current;
+            }
+        }
+        System.out.println("Most frequent character: " + mostFreq);
     
     sc.close();
     }
