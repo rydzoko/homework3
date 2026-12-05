@@ -1,6 +1,5 @@
+
 import java.util.Scanner;
-
-
 
 public class StringsJava {
     public static void main(String[] args) {
@@ -179,6 +178,21 @@ public class StringsJava {
 
     //////////////////////////
     System.out.println("\n\ntask11\n\n");
+    String sometext = "  hey   world   for someone!  ";
+        int wordCount = 0;
+
+        for (int i = 0; i < sometext.length();i++) {
+            if (sometext.charAt(i) != ' ') { 
+                if (i == 0 || sometext.charAt(i- 1) == ' ') {
+                    wordCount++;
+                }
+            }
+        }
+        System.out.println("Word count is at: " + wordCount);
+
+
+
+    ///////////////////
 
     
     sc.close();
