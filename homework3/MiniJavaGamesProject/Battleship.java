@@ -237,7 +237,7 @@ public static void main(String[] args) {
                 intBotShipArea[userInputIntY][userInputIntX] = 9;
                 botShipAmo--;
                 if (botShipAmo==0) {
-                    userWon=false;
+                    userWon=true;
                     break startinghere;
                 }
             } else if (intBotShipArea[userInputIntY][userInputIntX]==0) { //the same thing, but here user missed the shot
@@ -260,7 +260,7 @@ public static void main(String[] args) {
                 intUserShipArea[botInputIntY][botInputIntX]=9;
                 userShipAmo--;
                 if (userShipAmo==0) {
-                    userWon=true;
+                    userWon=false;
                     break startinghere;
                 }
             } else if (intUserShipArea[botInputIntY][botInputIntX]==0) {
