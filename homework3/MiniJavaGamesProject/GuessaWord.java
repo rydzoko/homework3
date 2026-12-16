@@ -5,14 +5,15 @@ import java.util.Scanner;
 
 public class GuessaWord {
     public static void main(String[] args) {
+
         Scanner sc = new Scanner(System.in);
         
         Random rand = new Random();
 
         String userInput;
-        char userInputChar = ' '; //a temporary space to initialize the variable
+        char userInputChar = ' '; // a space saved as char  ' ' is a temporary space to initialize the variable
 
-        String[] guessWord = {"PSYCHOLOGY", "QUESTIONABLE", "ABSURDISM", "CINNAMON", "INABILITY", "quarantine", "Labyrinth", "Silhouette"}; 
+        String[] guessWord = {"PSYCHOLOGY", "QUESTIONABLE", "ABSURDISM", "CINNAMON", "INABILITY", "quarantine", "Labyrinth", "Silhouette", "java"}; 
         int randWordNum = rand.nextInt(guessWord.length);
         String randomWord="";
         randomWord = guessWord[randWordNum].toUpperCase();
