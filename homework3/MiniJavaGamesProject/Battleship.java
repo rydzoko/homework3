@@ -10,6 +10,8 @@ public class Battleship {
 public static void main(String[] args) {
 
     //note it!!!! the current verion is not yeat fully ready, though it's already playable, and foundations of it works as intended
+
+    // p.s: discard the previous note, everything now should work normally!!!!!
     Random rand = new Random();
     Scanner sc = new Scanner(System.in);
 
