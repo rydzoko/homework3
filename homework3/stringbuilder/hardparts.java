@@ -17,7 +17,6 @@ public class hardparts {
             }
         }
         System.out.println("Result: " + nospaces);
-
         //task   8
         System.out.print("Enter text: ");
         String txt = sc.nextLine();
@@ -31,17 +30,19 @@ public class hardparts {
         }
         System.out.println("Result: " + stars);
 
+
+
+
         //task9!!
         StringBuilder editor = new StringBuilder("Hello");
-        int choice = 0;
+        int choice= 0;
 
         while (choice != 6) {
             System.out.println("===== TEXT EDITOR =====\n1. Append text\n2. Insert text\n3. Delete character\n4. Reverse text\n5. Show text\n6. Exit");
             System.out.print("Choice: ");
             choice = sc.nextInt();
             sc.nextLine();
-
-            if (choice == 1) {
+            if (choice ==1) {
                 System.out.print("Enter text to append: ");
                 String add = sc.nextLine();
                 editor.append(add);
@@ -87,7 +88,7 @@ public class hardparts {
         int sum = 0;
 
         for (int i = 0; i < 3; i++) {
-            System.out.print("Enter name for student " + (i + 1) + ": ");
+            System.out.print("Enter name for student "+(i+ 1) + ": ");
             names[i] = sc.nextLine();
 
             System.out.print("Enter age for student " + (i + 1) + ": ");
@@ -105,7 +106,6 @@ public class hardparts {
             grades[i] = g;
             sum = sum + g;
         }
-
         StringBuilder report = new StringBuilder();
         report.append("===== STUDENT REPORT! =====\n");
         for (int i =0;i < 3; i++) {
@@ -128,7 +128,9 @@ public class hardparts {
 
 
 
-        
+
+
+
         sc.close();
     }
 }

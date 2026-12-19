@@ -42,10 +42,10 @@ public class easyparts {
         System.out.print("Enter a word: ");
         String line = sc.next();
         StringBuilder userin = new StringBuilder(line);
-
+        System.out.println("original: "+userin);
         userin.reverse();
 
-        System.out.println(userin);
+        System.out.println("its reverse: "+userin);
 
         //task6
 
